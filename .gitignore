@@ -1,0 +1,20 @@
+# --- Data -------------------------------------------------------------
+# Raw and processed data stay out of git: they are large, can be
+# re-downloaded with the scripts, and the source updates daily.
+data/
+
+# --- Secrets ----------------------------------------------------------
+# API keys (e.g. for the LLM extraction step) live in .env, never in git.
+.env
+
+# --- Python -----------------------------------------------------------
+__pycache__/
+*.pyc
+
+# --- Jupyter ----------------------------------------------------------
+.ipynb_checkpoints/
+
+# --- Editors and OS ---------------------------------------------------
+.vscode/
+Thumbs.db
+.DS_Store

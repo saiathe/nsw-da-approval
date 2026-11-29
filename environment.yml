@@ -1,0 +1,15 @@
+# Conda environment for the project.
+# Create it with:   conda env create -f environment.yml
+# Activate it with: conda activate nsw-da
+#
+# We start small and add packages as each phase needs them,
+# so every addition shows up as its own commit.
+name: nsw-da
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - requests      # calling the Planning Portal API
+  - pandas        # tables of DA records
+  - pyarrow       # saving tables as Parquet files (fast, compact)
+  - jupyterlab    # notebooks for exploration
